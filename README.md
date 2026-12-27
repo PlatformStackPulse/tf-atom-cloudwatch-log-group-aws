@@ -23,7 +23,7 @@ Terraform atom that provisions a single AWS CloudWatch Log Group for centralized
 
 ```hcl
 module "log_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-log-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-log-group-aws.git?ref=v1.1.0"
 
   # tf-label context
   namespace = "eg"
